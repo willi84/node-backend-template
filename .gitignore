@@ -1,0 +1,20 @@
+# npm
+node_modules
+
+# testing
+
+# other
+coverage
+.DS_Store
+tmp/
+
+# output
+output/projects.json
+dist
+output
+output/dist
+_site
+
+# config
+.vscode/
+IS_DEV
